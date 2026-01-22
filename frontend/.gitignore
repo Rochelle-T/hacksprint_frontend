@@ -1,0 +1,42 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Backend secrets (backend-local files)
+/backend/serviceAccount.json
+/backend/.env
+/backend/.env.local
+
+# Root/local secrets
+serviceAccount.json
+.env
+.env.local
+# Python virtual environments
+tts_env/
+tts-env/
+venv/
+env/
+*.pyc
+__pycache__/
+backend/tts_service/generated_audio/*

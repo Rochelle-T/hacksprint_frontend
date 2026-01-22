@@ -1,0 +1,464 @@
+.study-plan-section {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    background-color: var(--color-white);
+    padding: 32px;
+    border-radius: var(--card-radius);
+    box-shadow: var(--card-shadow);
+}
+
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.section-header h2 {
+    font-size: 20px;
+    color: var(--color-navy);
+    margin-bottom: 4px;
+}
+
+.section-header p {
+    color: var(--color-gray-text);
+    font-size: 14px;
+}
+
+.status-badge {
+    background-color: rgba(16, 185, 129, 0.1);
+    color: var(--color-success);
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+/* Quick Action Buttons */
+.study-plan-quick-actions {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 16px;
+    margin: 8px 0;
+}
+
+.quick-action-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 18px 24px;
+    border: 2.5px solid var(--color-navy);
+    border-radius: 12px;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    box-shadow: 4px 4px 0px var(--color-navy);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.quick-action-btn:hover {
+    transform: translate(-2px, -2px);
+    box-shadow: 6px 6px 0px var(--color-navy);
+}
+
+.quick-action-btn:active {
+    transform: translate(2px, 2px);
+    box-shadow: 2px 2px 0px var(--color-navy);
+}
+
+.audio-btn {
+    background: var(--color-soft-purple);
+    color: var(--color-navy);
+}
+
+.reading-btn {
+    background: var(--color-soft-pink);
+    color: var(--color-navy);
+}
+
+.mindmap-btn {
+    background: var(--color-soft-teal);
+    color: var(--color-navy);
+}
+
+.assessment-btn {
+    background: var(--color-soft-yellow);
+    color: var(--color-navy);
+}
+
+.timeline {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+}
+
+.timeline-item {
+    display: flex;
+    gap: 20px;
+    min-height: 140px;
+}
+
+.time-column {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 70px;
+    flex-shrink: 0;
+}
+
+.time-label {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--color-gray-text);
+    margin-top: 24px;
+}
+
+.time-line {
+    width: 2px;
+    flex: 1;
+    background-color: var(--color-soft-blue);
+    margin-top: 8px;
+    border-radius: 2px;
+}
+
+.task-card {
+    flex: 1;
+    border-radius: 16px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-bottom: 24px;
+    transition: transform 0.2s ease;
+}
+
+.task-card:hover {
+    transform: scale(1.01);
+}
+
+.task-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.task-info {
+    display: flex;
+    gap: 12px;
+}
+
+.task-icon {
+    width: 36px;
+    height: 36px;
+    background-color: rgba(255, 255, 255, 0.5);
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.task-info h3 {
+    font-size: 16px;
+    color: var(--color-navy);
+    font-weight: 600;
+}
+
+.task-subtitle {
+    font-size: 13px;
+    color: var(--color-gray-text);
+}
+
+.task-duration {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 12px;
+    color: var(--color-gray-text);
+    background-color: rgba(255, 255, 255, 0.5);
+    padding: 4px 8px;
+    border-radius: 6px;
+}
+
+.progress-bar-container {
+    height: 6px;
+    background-color: rgba(255, 255, 255, 0.4);
+    border-radius: 3px;
+    overflow: hidden;
+}
+
+.progress-bar {
+    height: 100%;
+    background-color: var(--color-navy);
+    border-radius: 3px;
+}
+
+.task-actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: auto;
+}
+
+.status-pending {
+    font-size: 13px;
+    color: var(--color-warning);
+    font-weight: 500;
+}
+
+.progress-text {
+    font-size: 13px;
+    color: var(--color-navy);
+    font-weight: 600;
+}
+
+.action-buttons {
+    display: flex;
+    gap: 8px;
+}
+
+.btn-start {
+    background-color: var(--color-navy);
+    color: var(--color-white);
+    padding: 6px 16px;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 500;
+    transition: opacity 0.2s;
+}
+
+.btn-start:hover {
+    opacity: 0.9;
+}
+
+.btn-secondary {
+    background-color: transparent;
+    color: var(--color-gray-text);
+    padding: 6px 12px;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.btn-secondary:hover {
+    background-color: rgba(0, 0, 0, 0.05);
+}
+
+.view-full-week {
+    align-self: flex-start;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--color-navy);
+    font-weight: 600;
+    font-size: 14px;
+    padding: 8px 0;
+    margin-top: -12px;
+}
+
+.view-full-week:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 640px) {
+    .timeline-item {
+        gap: 12px;
+    }
+
+    .time-column {
+        width: 60px;
+    }
+
+    .task-actions {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .action-buttons {
+        width: 100%;
+        margin-top: 8px;
+    }
+}
+/* ===============================
+   TEXT TO AUDIO FEATURE
+================================ */
+
+.text-to-audio-card {
+    background-color: var(--color-cream);
+    border-radius: 16px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.text-to-audio-header h3 {
+    font-size: 16px;
+    color: var(--color-navy);
+    font-weight: 600;
+}
+
+.text-to-audio-subtitle {
+    font-size: 13px;
+    color: var(--color-gray-text);
+}
+
+.text-to-audio-input {
+    width: 100%;
+    min-height: 110px;
+    padding: 12px 14px;
+    border-radius: 12px;
+    border: 1px solid rgba(0, 0, 0, 0.08);
+    font-family: inherit;
+    font-size: 14px;
+    resize: vertical;
+    background-color: var(--color-white);
+}
+
+.text-to-audio-input:focus {
+    outline: none;
+    border-color: var(--color-navy);
+}
+
+.text-to-audio-actions {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.generated-audio-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 6px;
+}
+
+.generated-audio-item {
+    background-color: var(--color-white);
+    border-radius: 12px;
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.audio-title {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--color-navy);
+}
+/* ===============================
+   TASK AUDIO SECTION
+================================ */
+
+.task-audio-section {
+    background-color: var(--color-soft-blue-light);
+    border-radius: 16px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.task-audio-title {
+    font-size: 16px;
+    color: var(--color-navy);
+    font-weight: 600;
+    margin: 0;
+}
+
+.task-audio-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.task-audio-item {
+    background-color: var(--color-white);
+    border-radius: 12px;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.task-audio-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.task-audio-info {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.task-audio-info h4 {
+    font-size: 15px;
+    color: var(--color-navy);
+    font-weight: 600;
+    margin: 0;
+}
+
+.task-subject {
+    font-size: 12px;
+    color: var(--color-gray-text);
+    font-weight: 500;
+}
+
+.diff-badge {
+    display: inline-block;
+    padding: 4px 10px;
+    border-radius: 12px;
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: capitalize;
+    width: fit-content;
+}
+
+.diff-easy {
+    background-color: rgba(16, 185, 129, 0.15);
+    color: var(--color-success);
+}
+
+.diff-medium {
+    background-color: rgba(251, 191, 36, 0.15);
+    color: #f59e0b;
+}
+
+.diff-hard {
+    background-color: rgba(239, 68, 68, 0.15);
+    color: #ef4444;
+}
+
+.task-audio-player {
+    width: 100%;
+    height: 40px;
+    border-radius: 8px;
+}
+
+.loading-spinner {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.loading-spinner p {
+    font-size: 14px;
+    color: var(--color-gray-text);
+    animation: pulse 1.5s ease-in-out infinite;
+}
+
+@keyframes pulse {
+    0%, 100% {
+        opacity: 1;
+    }
+    50% {
+        opacity: 0.5;
+    }
+}
